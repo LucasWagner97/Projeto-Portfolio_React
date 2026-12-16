@@ -26,12 +26,6 @@ npm install
 npm run dev
 ```
 
-## 🌐 Deploy Rápido (Vercel / Netlify)
-
-1. Suba os arquivos deste projeto para o repositório `Projeto-Portfolio_React` no seu GitHub.
-2. Conecte o repositório na **Vercel** (`https://vercel.com/`).
-3. Clique em **Deploy** (a Vercel detecta Vite + React automaticamente e publica o link em menos de 1 minuto).
-
 ## 👨‍💻 Autor
 
 **Lucas Wagner da Silva Bighi**  
